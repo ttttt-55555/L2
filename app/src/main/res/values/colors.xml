@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors - Bottle Green Theme -->
+    <color name="primary_dark">#004D40</color> <!-- Deep Bottle Green -->
+    <color name="primary_light">#00695C</color>
+    <color name="primary_variant">#00251A</color>
+    
+    <!-- Secondary Colors - Mint Green -->
+    <color name="secondary_dark">#26A69A</color>
+    <color name="secondary_light">#80CBC4</color>
+    <color name="secondary_variant">#00796B</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#F1F8E9</color> <!-- Light Green tint -->
+    <color name="background_dark">#121212</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_light">#FFFFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_gold">#FFD700</color> <!-- Unique accent -->
+    <color name="accent_success">#388E3C</color>
+    <color name="accent_danger">#C62828</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#1B5E20</color> <!-- Dark Green text -->
+    <color name="text_secondary_light">#4E342E</color> <!-- Brownish for contrast -->
+    <color name="text_primary_dark">#E8F5E9</color>
+    <color name="text_secondary_dark">#B9F6CA</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_stroke">#C8E6C9</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary">#004D40</color>
+    <color name="button_primary_pressed">#00251A</color>
+    <color name="button_secondary">#26A69A</color>
+    
+    <!-- Status Bar -->
+    <color name="status_bar">#00251A</color>
+</resources>
